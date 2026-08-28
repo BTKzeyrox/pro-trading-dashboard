@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+.manus-logs/
+ohlc_2025/
+ohlc_2025_2026_aug_5markets/
+ohlc_2026_jun_aug/
+*.zip
+*.csv
